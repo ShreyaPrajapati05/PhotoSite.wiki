@@ -8,12 +8,12 @@ We have basically created three Model – User, Photo and Comment.
 The controller and routes are being created such that the data from the database is being fetched and display on the view from below link:
 	http://localhost:3000/user/index
 	http://localhost:3000/photo/index/1
-Rails Version: 6.0.2.1
-Ruby Version: 2.6.5
-Yarn version: 1.22.0
-Node version:12.16.0
-NPM version: 6.13.4
-Web-packer version: 4.2.2
+* Rails Version: 6.0.2.1
+* Ruby Version: 2.6.5
+* Yarn version: 1.22.0
+* Node version:12.16.0
+* NPM version: 6.13.4
+* Web-packer version: 4.2.2
 
 
 You tube link: https://youtu.be/kxF4ucIPNLI
