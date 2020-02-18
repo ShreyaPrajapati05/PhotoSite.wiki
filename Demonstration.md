@@ -1,7 +1,7 @@
 **# Demonstration:**
 Web page link: http://localhost:3000/user/index
 
-****Default Page: ****
+**Default Page**
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/1.png)
 	Screenshot-1
