@@ -1,7 +1,7 @@
 **# Demonstration:**
 Web page link: http://localhost:3000/user/index
 
-**Default Page: **
+****Default Page: ****
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/1.png)
 	Screenshot-1
@@ -31,6 +31,7 @@ If we click on Paris Hilton then only change the url and get the details of user
 Displays the picture of Paris Hilton.
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/4.png)
+
      Screenshot-4
 
 Details: I have also put the link on User’s first_name and clicking of this link it will redirect to the top page. 
@@ -38,6 +39,7 @@ Details: I have also put the link on User’s first_name and clicking of this li
 User4: (Barak Obama)
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/5.png)
+
     Screenshot-5
 
 **Details**: In this screen there are four photos of user Barak Obama.
@@ -45,6 +47,7 @@ User4: (Barak Obama)
 User5: (Santa Claus)
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/6.png)
+
    Screenshot-6
 
 
