@@ -4,7 +4,7 @@ Web page link: http://localhost:3000/user/index
 Default Page: 
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/1.png)
-				        Screenshot 1
+	Screenshot 1
 
 Details:
 
@@ -16,7 +16,7 @@ This is the default web page for my web application. In this page there are list
 User 1 (Justin): 
  
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/2.png)
-			                   Screenshot2
+			  Screenshot2
 
 Details:
 After clicking on user Justin as in screenshot1, page redirect to index method of Photo controller. Also, we need to this path into Routes file. This page shows the photos of Justin and where photos are created and also displays any comments on photo.  
@@ -38,16 +38,17 @@ Details: I have also put the link on User’s first_name and clicking of this li
 User4: (Barak Obama)
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/5.png)
-						Screenshot-5
+		Screenshot-5
 
 Details: In this screen there are four photos of user Barak Obama.
 
 User5: (Santa Claus)
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/6.png)
+ Screenshot - 6
 
 User 6: (John)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/7.png)
- 
+Screenshot 7  
 
 Details: In this user, there are more than one comments available for his photo.
