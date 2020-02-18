@@ -1,0 +1,75 @@
+Demonstration:
+Web page link: http://localhost:3000/user/index
+
+Default Page: 1
+ 
+				        Screenshot 1
+
+
+Details:
+
+This is the default web page for my web application. In this page there are list of users and their basic details like first_name , last_name and unique id. If we click on any data column data then it will redirect the index method of photo controller.
+
+
+
+
+User 1 (Justin): 
+ 
+
+			                   Screenshot2
+
+Details:
+After clicking on user Justin as in screenshot1, page redirect to index method of Photo controller. Also, we need to this path into Routes file. This page shows the photos of Justin and where photos are created and also displays any comments on photo.  
+
+
+
+User2: Paris Hilton
+ 
+			                     Screenshot-3
+
+Details:
+If we click on Paris Hilton then only change the url and get the details of user where user_id is 2. 
+Displays the picture of Paris Hilton.
+
+ 
+					Screenshot-4
+
+Details: I have also put the link on User’s first_name and clicking of this link it will redirect to the top page. 
+
+
+
+
+
+
+
+User4: (Barak Obama)
+
+ 
+						Screenshot-5
+
+
+Details: In this screen there are four photos of user Barak Obama.
+
+
+
+
+
+
+User5: (Santa Claus)
+
+ 
+
+
+
+
+
+
+
+
+
+
+User 6: (John)
+
+ 
+
+Details: In this user, there are more than one comments available for his photo.
