@@ -24,34 +24,35 @@ After clicking on user Justin as in screenshot1, page redirect to index method o
 **User2: Paris Hilton**
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/3.png)
  
-Screenshot-3
+     Screenshot-3
 
 **Details:**
 If we click on Paris Hilton then only change the url and get the details of user where user_id is 2. 
 Displays the picture of Paris Hilton.
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/4.png)
-		Screenshot-4
+     Screenshot-4
 
 Details: I have also put the link on User’s first_name and clicking of this link it will redirect to the top page. 
 
 User4: (Barak Obama)
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/5.png)
-		Screenshot-5
+    Screenshot-5
 
-Details: In this screen there are four photos of user Barak Obama.
+**Details**: In this screen there are four photos of user Barak Obama.
 
 User5: (Santa Claus)
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/6.png)
-       Screenshot-6
+   Screenshot-6
 
 
 
-User 6: (John)
+**User 6: (John)**
+
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/7.png)
   
-Screenshot 7  
+  Screenshot 7  
 
-Details: In this user, there are more than one comments available for his photo.
+**Details**: In this user, there are more than one comments available for his photo.
