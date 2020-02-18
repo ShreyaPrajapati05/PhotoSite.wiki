@@ -45,10 +45,13 @@ Details: In this screen there are four photos of user Barak Obama.
 User5: (Santa Claus)
 
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/6.png)
-     Screenshot-6
+       Screenshot-6
+
+
 
 User 6: (John)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/images/7.png)
-  Screenshot 7  
+  
+Screenshot 7  
 
 Details: In this user, there are more than one comments available for his photo.
