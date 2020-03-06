@@ -11,8 +11,12 @@ Docker Discovery: Initially , we read all the commands that are used for build t
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/6.png)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/7.png)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/8.png)
-![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/1.png)
-![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/1.png)
-![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/1.png)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/9.png)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/10.png)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/11.png)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/12.png)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/13.png)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/14.png)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/15.png)
 
 
