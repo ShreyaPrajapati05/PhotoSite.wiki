@@ -29,6 +29,15 @@ Docker Discovery: Initially , we read all the commands that are used for build t
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/10.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/11.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/12.JPG)
+
+Using these commands we install docker onto the instance and then pull it from the docker hub
+
+1.sudo snap install docker
+
+2.docker run -d -p 3000:3000 name/repository:latest
+
+3.docker pull name/repository
+
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/13.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/14.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/15.JPG)
