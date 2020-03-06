@@ -2,7 +2,9 @@
 
 **You tube link:**
 Docker Discovery: Initially , we read all the commands that are used for build the image , display the images and run the image. Later, we created id in the docker hub which only accepting the college emails. They are not sending verification code to personal emails.Later we also went through how to install docker in local system as well as in AWS EC2.We also discussed about issues that we are got while working with docker.I wrote docker file and docker-compose.yml files where I specified all the dependencies that are required for application to run. Then I build image and pushed it to docker hub by creating a repository. I installed docker in aws ec2 ubuntu server and pulled the repository and ran the application.
-**Part 2**
+**Part 2** Section 2 :- Demonstration of Application working
+
+First of all, I gave the command for docker to build the image-
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/1PNG.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/2.JPG)
 
