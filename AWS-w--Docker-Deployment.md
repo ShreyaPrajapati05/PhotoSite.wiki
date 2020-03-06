@@ -46,3 +46,7 @@ Using these commands we install docker onto the instance and then pull it from t
 
 **Part-3**
 The Application deployed successfully and it is up Implemented Everything
+
+SECTION 4:- YouTube URL:
+
+SECTION 5:- Special ISSUE 1 : what happens when an instance stops running Answer- when you shut down, your data is lost hence we create image so that the data is not lost and can be retained for that instance.
