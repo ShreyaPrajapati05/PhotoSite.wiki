@@ -42,3 +42,5 @@ Using these commands we install docker onto the instance and then pull it from t
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/14.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/15.JPG)
 
+**Part-3**
+The Application deployed successfully and it is up Implemented Everything
