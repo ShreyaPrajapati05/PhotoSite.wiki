@@ -11,4 +11,7 @@ Docker Discovery: Initially , we read all the commands that are used for build t
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/2.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/2.JPG)
 ![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/2.JPG)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/2.JPG)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/2.JPG)
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/2.JPG)
 
