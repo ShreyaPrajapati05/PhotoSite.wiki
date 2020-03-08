@@ -53,3 +53,4 @@ The Application deployed successfully and it is up Implemented Everything
 **Part2** : [ https://youtu.be/oQuhdkKEnAY]( https://youtu.be/oQuhdkKEnAY)
 
 **Part 6**:- Special ISSUE 1 : what happens when an instance stops running Answer- when you shut down, your data is lost hence we create image so that the data is not lost and can be retained for that instance.
+SECTION 6) Special ISSUE 2 : The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
