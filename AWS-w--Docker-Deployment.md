@@ -1,6 +1,7 @@
 **Part 1 Project**: The Main Purpose of the project is to Deploy the developed rails application into the AWS EC2 using docker.Docker is the used for creating packages for cross environments Another objective of this project is to learn about how to deploy applications into the cloud and also how to use docker for deployments.
 
-**You tube link:**
+**You tube link:** [https://youtu.be/oWjq_W8oBn0](https://youtu.be/oWjq_W8oBn0)
+**Part2** : [ https://youtu.be/oQuhdkKEnAY]( https://youtu.be/oQuhdkKEnAY)
 Docker Discovery: Initially , we read all the commands that are used for build the image , display the images and run the image. Later, we created id in the docker hub which only accepting the college emails. They are not sending verification code to personal emails.Later we also went through how to install docker in local system as well as in AWS EC2.We also discussed about issues that we are got while working with docker.I wrote docker file and docker-compose.yml files where I specified all the dependencies that are required for application to run. Then I build image and pushed it to docker hub by creating a repository. I installed docker in aws ec2 ubuntu server and pulled the repository and ran the application.
 **Part 2** Section 2 :- Demonstration of Application working
 
@@ -47,6 +48,8 @@ Using these commands we install docker onto the instance and then pull it from t
 **Part-3**
 The Application deployed successfully and it is up Implemented Everything
 
-**Part 4**:- YouTube URL:
+**Part 4**:- 
+**You tube link:** [https://youtu.be/oWjq_W8oBn0](https://youtu.be/oWjq_W8oBn0)
+**Part2** : [ https://youtu.be/oQuhdkKEnAY]( https://youtu.be/oQuhdkKEnAY)
 
 **Part 6**:- Special ISSUE 1 : what happens when an instance stops running Answer- when you shut down, your data is lost hence we create image so that the data is not lost and can be retained for that instance.
