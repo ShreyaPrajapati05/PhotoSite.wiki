@@ -52,5 +52,6 @@ The Application deployed successfully and it is up Implemented Everything
 **You tube link:** [https://youtu.be/oWjq_W8oBn0](https://youtu.be/oWjq_W8oBn0)
 **Part2** : [ https://youtu.be/oQuhdkKEnAY]( https://youtu.be/oQuhdkKEnAY)
 
-**Part 6**:- Special ISSUE 1 : what happens when an instance stops running Answer- when you shut down, your data is lost hence we create image so that the data is not lost and can be retained for that instance.
-SECTION 6) Special ISSUE 2 : The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
+**Part 5**:- Special ISSUE 1 : what happens when an instance stops running Answer- when you shut down, your data is lost hence we create image so that the data is not lost and can be retained for that instance.
+Part 6: Special ISSUE 2 : The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
+![](https://github.com/ShreyaPrajapati05/PhotoSite/blob/master/app/assets/16.JPG)
